@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="theme-color" content="#101522">
+
+  <title>İbne Club</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js"></script>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <header>
+      <div class="logo">🎧</div>
+      <h1>İbne Club</h1>
+      <p>yaylan hakan23 eypio</p>
+    </header>
+
+    <!-- Odaya giriş ekranı -->
+
+    <section id="entry" class="panel">
+
+      <button id="createBtn">
+        🚀 Oda oluştur
+      </button>
+
+      <div class="separator">YA DA</div>
+
+      <input
+        id="roomInput"
+        placeholder="Oda kodunu gir"
+        autocomplete="off"
+      >
+
+      <button id="joinBtn" class="secondary">
+        Odaya katıl
+      </button>
+
+    </section>
+
+    <!-- Görüşme ekranı -->
+
+    <section id="chat" class="panel hidden">
+
+      <div class="meeting-header">
+
+        <div>
+          <p class="room-label">GÖRÜŞME ODASI</p>
+          <div class="room-code" id="roomCode"></div>
+        </div>
+
+        <button id="copyBtn" class="invite-btn">
+          🔗 Davet et
+        </button>
+
+      </div>
+
+      <div class="meeting-info">
+
+        <div class="live-indicator">
+          <span></span>
+          CANLI GÖRÜŞME
+        </div>
+
+        <div id="participantCount">
+          1 kişi
+        </div>
+
+      </div>
+
+      <div id="status">
+        Bağlantı hazırlanıyor...
+      </div>
+
+      <!-- Herkesin kamerası burada -->
+
+      <div id="videoGrid" class="video-grid">
+
+      </div>
+
+      <!-- Kontroller -->
+
+      <div class="controls">
+
+        <button id="micBtn" class="control-btn">
+          🎙️ Mikrofonu kapat
+        </button>
+
+        <button id="cameraBtn" class="control-btn camera-off">
+          📷 Kamerayı aç
+        </button>
+
+        <button id="leaveBtn" class="control-btn leave">
+          📞 Görüşmeden ayrıl
+        </button>
+
+      </div>
+
+    </section>
+
+    <footer>
+      İbne Club · Sesli ve Görüntülü Sohbet
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
